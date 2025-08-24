@@ -1,0 +1,274 @@
+2025-08-24 12:11:17 [main] INFO  TESTNG_ListnerTestcase1 - Invoking the browser
+2025-08-24 12:11:49 [main] INFO  TESTNG_ListnerTestcase1 - Invoking the browser
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 3 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 7 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 26 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 12:21:50 [main] INFO  Utils - [TestNG] Running:
+  C:\Users\Supraja\AppData\Local\Temp\testng-eclipse-896767258\testng-customsuite.xml
+
+2025-08-24 12:21:50 [main] INFO  Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 9 ms.
+2025-08-24 12:21:51 [main] INFO  WebDriverManager - Using chromedriver 139.0.7258.138 (resolved driver for Chrome 139)
+2025-08-24 12:21:51 [main] INFO  WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Supraja\.cache\selenium\chromedriver\win64\139.0.7258.138\chromedriver.exe
+2025-08-24 12:22:06 [main] INFO  TESTNG_ListnerTestcase1 - Invoking the browser
+2025-08-24 12:22:06 [main] INFO  WebDriverManager - Using chromedriver 139.0.7258.138 (resolved driver for Chrome 139)
+2025-08-24 12:22:06 [main] INFO  WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Supraja\.cache\selenium\chromedriver\win64\139.0.7258.138\chromedriver.exe
+2025-08-24 12:22:11 [main] INFO  TESTNG_ListnerTestcase1 - Invoking the browser
+2025-08-24 12:22:44 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@79a04e5f: 204 ms
+2025-08-24 12:22:44 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@26350ea2: 29 ms
+2025-08-24 12:22:44 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@6c841199: 24 ms
+2025-08-24 12:22:44 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@2d64160c: 20 ms
+2025-08-24 12:22:44 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@6cbd0674: 27 ms
+2025-08-24 12:22:44 [main] INFO  Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@55d58825: 1 ms
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 4 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 5 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 13 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 13:05:46 [main] INFO  Utils - [TestNG] Running:
+  C:\Users\Supraja\AppData\Local\Temp\testng-eclipse-1714636968\testng-customsuite.xml
+
+2025-08-24 13:05:46 [main] INFO  Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 7 ms.
+2025-08-24 13:05:47 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@46678e49: 126 ms
+2025-08-24 13:05:47 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@77c7ed8e: 34 ms
+2025-08-24 13:05:48 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@48535004: 31 ms
+2025-08-24 13:05:48 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@7918c7f8: 27 ms
+2025-08-24 13:05:48 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@7144655b: 12 ms
+2025-08-24 13:05:48 [main] INFO  Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@5c82cd4f: 0 ms
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 6 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 13 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 27 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 13:31:38 [main] INFO  Utils - [TestNG] Running:
+  C:\Users\Supraja\AppData\Local\Temp\testng-eclipse-1225423547\testng-customsuite.xml
+
+2025-08-24 13:31:39 [main] INFO  Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 19 ms.
+2025-08-24 13:31:41 [main] INFO  WebDriverManager - Using chromedriver 139.0.7258.138 (resolved driver for Chrome 139)
+2025-08-24 13:31:41 [main] INFO  WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Supraja\.cache\selenium\chromedriver\win64\139.0.7258.138\chromedriver.exe
+2025-08-24 13:31:56 [main] INFO  TestDatabaseFetch - Invoking the browser
+2025-08-24 13:31:56 [main] INFO  TestDatabaseFetch - Entering the username
+2025-08-24 13:32:01 [main] INFO  TestDatabaseFetch - Entering the password
+2025-08-24 13:32:19 [main] INFO  WebDriverManager - Using chromedriver 139.0.7258.138 (resolved driver for Chrome 139)
+2025-08-24 13:32:19 [main] INFO  WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Supraja\.cache\selenium\chromedriver\win64\139.0.7258.138\chromedriver.exe
+2025-08-24 13:32:45 [main] INFO  TestDatabaseFetch - Invoking the browser
+2025-08-24 13:32:45 [main] INFO  TestDatabaseFetch - Entering the username
+2025-08-24 13:32:50 [main] INFO  TestDatabaseFetch - Entering the password
+2025-08-24 13:33:06 [main] INFO  WebDriverManager - Using chromedriver 139.0.7258.138 (resolved driver for Chrome 139)
+2025-08-24 13:33:06 [main] INFO  WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Supraja\.cache\selenium\chromedriver\win64\139.0.7258.138\chromedriver.exe
+2025-08-24 13:33:10 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@20c812c8: 301 ms
+2025-08-24 13:33:10 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@664632e9: 65 ms
+2025-08-24 13:33:10 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@67770b37: 52 ms
+2025-08-24 13:33:10 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@3635099: 13 ms
+2025-08-24 13:33:10 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@25a94b55: 19 ms
+2025-08-24 13:33:10 [main] INFO  Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@6adc5b9c: 0 ms
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 3 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 4 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 12 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:17:32 [main] INFO  Utils - [TestNG] Running:
+  C:\Users\Supraja\AppData\Local\Temp\testng-eclipse-1021264134\testng-customsuite.xml
+
+2025-08-24 14:17:32 [main] INFO  Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 5 ms.
+2025-08-24 14:17:34 [main] INFO  WebDriverManager - Using chromedriver 139.0.7258.138 (resolved driver for Chrome 139)
+2025-08-24 14:17:34 [main] INFO  WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Supraja\.cache\selenium\chromedriver\win64\139.0.7258.138\chromedriver.exe
+2025-08-24 14:17:41 [main] INFO  TestDatabaseFetch - Invoking the browser
+2025-08-24 14:17:43 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@3b83459e: 125 ms
+2025-08-24 14:17:43 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@78fe204a: 25 ms
+2025-08-24 14:17:43 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@78d9f51b: 20 ms
+2025-08-24 14:17:43 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@4cffcc61: 25 ms
+2025-08-24 14:17:43 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@38d08cb5: 8 ms
+2025-08-24 14:17:43 [main] INFO  Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@363c32cc: 0 ms
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 5 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 7 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:19:14 [main] INFO  Utils - [TestNG] Running:
+  C:\Users\Supraja\AppData\Local\Temp\testng-eclipse--770775293\testng-customsuite.xml
+
+2025-08-24 14:19:14 [main] INFO  Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 6 ms.
+2025-08-24 14:19:15 [main] INFO  WebDriverManager - Using chromedriver 139.0.7258.138 (resolved driver for Chrome 139)
+2025-08-24 14:19:15 [main] INFO  WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Supraja\.cache\selenium\chromedriver\win64\139.0.7258.138\chromedriver.exe
+2025-08-24 14:19:24 [main] INFO  TestDatabaseFetch - Invoking the browser
+2025-08-24 14:19:24 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@30893e08: 126 ms
+2025-08-24 14:19:24 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@6f1b8544: 31 ms
+2025-08-24 14:19:24 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@668625f5: 26 ms
+2025-08-24 14:19:24 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@6d099323: 14 ms
+2025-08-24 14:19:24 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@b46e103: 17 ms
+2025-08-24 14:19:24 [main] INFO  Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@2b0e9f30: 0 ms
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 16 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 3 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 18 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-08-24 14:20:48 [main] INFO  Utils - [TestNG] Running:
+  C:\Users\Supraja\AppData\Local\Temp\testng-eclipse--675418863\testng-customsuite.xml
+
+2025-08-24 14:20:48 [main] INFO  Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 9 ms.
+2025-08-24 14:20:49 [main] INFO  WebDriverManager - Using chromedriver 139.0.7258.138 (resolved driver for Chrome 139)
+2025-08-24 14:20:49 [main] INFO  WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Supraja\.cache\selenium\chromedriver\win64\139.0.7258.138\chromedriver.exe
+2025-08-24 14:20:56 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@ff23ae7: 148 ms
+2025-08-24 14:20:56 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@3c3c4a71: 49 ms
+2025-08-24 14:20:56 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@439b15f2: 28 ms
+2025-08-24 14:20:56 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@17f3eefb: 16 ms
+2025-08-24 14:20:56 [main] INFO  Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@1f346ad2: 6 ms
+2025-08-24 14:20:56 [main] INFO  Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@46a145ba: 0 ms
+2025-08-24 14:23:31 [main] INFO  TestDatabaseFetch - Invoking the browser
+2025-08-24 14:24:27 [main] INFO  TestDatabaseFetch - Invoking the browser
+2025-08-24 14:24:46 [main] INFO  TestDatabaseFetch - Invoking the browser
+2025-08-24 14:24:46 [main] INFO  TestDatabaseFetch - Entering the username
+2025-08-24 14:24:50 [main] INFO  TestDatabaseFetch - Entering the password
+2025-08-24 14:25:20 [main] INFO  TestDatabaseFetch - Invoking the browser
